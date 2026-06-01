@@ -1,0 +1,11 @@
+# Ignore PDFs as they are large and generated
+*.pdf
+# Ignore generated jsonl results
+*.jsonl
+results/
+# Ignore python cache
+__pycache__/
+*.pyc
+# Ignore virtual environments if any
+venv/
+.env/
